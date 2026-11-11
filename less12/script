@@ -1,0 +1,51 @@
+let enrollBtn = document.querySelector('#enroll-button');
+let status = document.querySelector('#status');
+enrollBtn.addEventListener('click', function() {
+    //alert('You have successfully enrolled!');
+    status.textContent = 'You have successfully enrolled!';
+    status.classList.add('success');
+    enrollBtn.textContent = 'Enrolled';
+});
+
+let studentsName = document.querySelector('#studentsName');
+let welcome = document.querySelector('#welcome');
+studentsName.addEventListener('input', function() {
+    let name = studentsName.value.trim();
+    if (name === ""){
+        welcome.textContent = 'Welcome, Student!';
+    }
+    else{
+        welcome.textContent = 'Welcome, ' + name + '!';
+    }
+})
+
+let format = document.querySelector('#format');
+let price = document.querySelector('#price');
+
+format.addEventListener('change', function() {
+    let selectPrice = Number(format.value);
+    price.textContent = selectPrice + 'грн';
+});
+
+let detailBtn = document.querySelector('#detailButton');
+let details = document.querySelector('#details');
+detailBtn.addEventListener('click', function() {
+    details.classList.toggle('hidden');
+    if (details.classList.contains('hidden')) {
+        detailBtn.textContent = 'Show Details';
+    }
+    else {
+        detailBtn.textContent = 'Hide Details';
+    }
+});
+
+let card = document.querySelector('#card');
+card.addEventListener('click', function() {
+    card.classList.toggle('dark');
+    if (card.classList.contains('dark')) {
+        card.textContent = 'Dark Mode';
+    }
+    else {
+        card.textContent = 'Light Mode';
+    }
+});
