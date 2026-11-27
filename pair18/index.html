@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+    <p class="brand">COMUNITY</p>
+    <h1>Create acount</h1>
+    <p class="subtitle">Join us</p>
+    <form id="register-form" novalidate>
+        <div class="field">
+            <label>Username</label>
+            <input type = "text" id = "username" placeholder="Ivan">
+            <small id="username-error"class = "error-message"></small>
+        </div>
+        <div class="field">
+            <label>Email</label>
+            <input type = "email" id = "email" placeholder="ivan@example.com">
+            <small id="email-error" class = "error"></small>
+        </div>
+        <div class="field">
+            <label>Password</label>
+            <input type = "password" id = "password" placeholder="min 8 characters">
+            <small id="password-error" class = "error"></small>
+            <button id="togle-pasword" class = "togle" type="button"👀></button>
+        </div>
+        <div class = "strange-track">
+            <div class="strange-bar"></div>
+        </div>
+        <small id = "strange-text">Надійність пароля</small>
+
+        <div class="field">
+            <label>Confirm Password</label>
+            <input id = "confirmed-password" type = "password" placeholder="confirm your password"></input>
+            <small id="confirmed-password-error" class = "error"></small>
+        </div>
+
+        <div class="field">
+            <label class="terms">
+                <input type="checkbox" checked="checked" name="terms" id="terms">
+            погоджуюсь з умовами</label>
+            <small id="terms-error" class = "error"></small>
+        </div>
+        <button class = "submit" type = "submit">Зареєструватися</button>
+        <p id="result"></p>
+    </form>
+</main>
+</body>
+</html>
